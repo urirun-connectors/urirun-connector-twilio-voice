@@ -6,11 +6,15 @@
   "summary": "Dry-run-first outbound voice calls with consent and mutation gates.",
   "repository": "https://github.com/urirun-connectors/urirun-connector-twilio-voice",
   "routes": [
-    "twilio://host/voice/doctor/query/report",
+    "twilio://host/call/command/cancel",
     "twilio://host/call/command/create",
     "twilio://host/call/query/status",
-    "twilio://host/call/command/cancel"
+    "twilio://host/voice/doctor/query/report"
   ],
-  "uriSchemes": ["twilio"],
-  "adapterKinds": ["http-api"]
+  "uriSchemes": [
+    "twilio"
+  ],
+  "adapterKinds": [
+    "local-function"
+  ]
 }
