@@ -1,0 +1,62 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:60198f3371b6d9e6c5b21dbc87ec7775e8955fee5590b796f0bbea273eae430e",
+      "effects": [
+        "write"
+      ],
+      "id": "twilio://host/call/command/cancel",
+      "scheme": "twilio",
+      "source_id": "TWILIO_VOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_twilio_voice/connector.manifest.json",
+      "uri": "twilio://host/call/command/cancel"
+    },
+    {
+      "content_sha256": "sha256:60198f3371b6d9e6c5b21dbc87ec7775e8955fee5590b796f0bbea273eae430e",
+      "effects": [
+        "write"
+      ],
+      "id": "twilio://host/call/command/create",
+      "scheme": "twilio",
+      "source_id": "TWILIO_VOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_twilio_voice/connector.manifest.json",
+      "uri": "twilio://host/call/command/create"
+    },
+    {
+      "content_sha256": "sha256:60198f3371b6d9e6c5b21dbc87ec7775e8955fee5590b796f0bbea273eae430e",
+      "effects": [
+        "read"
+      ],
+      "id": "twilio://host/call/query/status",
+      "scheme": "twilio",
+      "source_id": "TWILIO_VOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_twilio_voice/connector.manifest.json",
+      "uri": "twilio://host/call/query/status"
+    },
+    {
+      "content_sha256": "sha256:60198f3371b6d9e6c5b21dbc87ec7775e8955fee5590b796f0bbea273eae430e",
+      "effects": [
+        "read"
+      ],
+      "id": "twilio://host/voice/doctor/query/report",
+      "scheme": "twilio",
+      "source_id": "TWILIO_VOICE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_twilio_voice/connector.manifest.json",
+      "uri": "twilio://host/voice/doctor/query/report"
+    }
+  ],
+  "entry_count": 4,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "TWILIO_VOICE_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_twilio_voice/connector.registry.policy",
+  "spec_sha256": "sha256:b2364c4b5c11b21680026b7b8041aa16604b0663f14ecc94246fabe2beabc66d",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
