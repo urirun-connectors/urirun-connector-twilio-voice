@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:c973d035da01a58f285a3046c37b2022c1b608d6328883211fa6f13de9496504",
+  "entryCount": 4,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:15f9f5206fd84066929ca009056d041fe1fefe76da985da61e47ec160296d8bb",
+      "format": "toon@1",
+      "path": "urirun_connector_twilio_voice/generated/twilio-voice-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "TWILIO_VOICE_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:1e6195f1e11bfb09dd43fb2afb3cc7a977238cc1bf6cf08e5617e3090c1603ac",
+  "source": "urirun_connector_twilio_voice/connector.registry.policy",
+  "specSha256": "sha256:b2364c4b5c11b21680026b7b8041aa16604b0663f14ecc94246fabe2beabc66d",
+  "target": "urirun_connector_twilio_voice/generated/twilio-voice-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}

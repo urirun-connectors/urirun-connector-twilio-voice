@@ -1,0 +1,6 @@
+# wellmanifest.registry/toon@1 projection=TWILIO_VOICE_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[4]{id,uri,source_kind,effects}:
+  twilio://host/call/command/cancel,twilio://host/call/command/cancel,connector,write
+  twilio://host/call/command/create,twilio://host/call/command/create,connector,write
+  twilio://host/call/query/status,twilio://host/call/query/status,connector,read
+  twilio://host/voice/doctor/query/report,twilio://host/voice/doctor/query/report,connector,read
